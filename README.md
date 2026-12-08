@@ -1,6 +1,6 @@
 # LLM evals for R
 
-An R support bot whose AI call is tested on every pull request with [tinyeval](https://tinyeval.com).
+An R support bot whose AI call is tested on every pull request with [tinyeval](https://tinyeval.com). With [evalship](https://evalship.com), each pull request also gets a comment that compares it with main and tells flaky evals from real drops.
 
 ## Run it
 
